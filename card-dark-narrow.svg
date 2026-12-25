@@ -1,95 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1220.6" viewBox="0 0 390 1220.6" role="img" aria-label="Ayush Yadav, AI/ML engineer. AI Specialist at Xclusive Interiors. RAG pipelines, LLM agents, and the infrastructure around them. Open to AI/ML roles.">
-  <rect width="390" height="1220.6" fill="#17112B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1251.8333333333335" viewBox="0 0 390 1251.8333333333335" role="img" aria-label="Ayush Yadav, AI/ML engineer. AI Specialist at Xclusive Interiors. RAG pipelines, LLM agents, and the infrastructure around them. Open to AI/ML roles.">
+  <rect width="390" height="1251.8333333333335" fill="#17112B"/>
   <style>text{white-space:pre}</style>
-  <g fill="#E8E3F5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.0" xml:space="preserve">
-    <text x="63.0" y="57.6">              .d@@@@@@@@C</text>
-    <text x="63.0" y="70.3">            @@@@@@@@@@@@@@</text>
-    <text x="63.0" y="82.9">          :@@@@@@@@@@@@@@@+: X</text>
-    <text x="63.0" y="95.6">        m@@@@@@@@@@@@@@@@@@@@@@@@</text>
-    <text x="63.0" y="108.2">      @@@@@@@@@@@@@@@@@@@@@@@@@@X@@</text>
-    <text x="63.0" y="120.9">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.</text>
-    <text x="63.0" y="133.5">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
-    <text x="63.0" y="146.2">    @@@@@@@@@d#@@@@@@@@@@@@@@@@@@@@</text>
-    <text x="63.0" y="158.8">    @@@@@@@m**+-+*X+::-d@@@@@@@@@@@@:  +</text>
-    <text x="63.0" y="171.5">    @@@@@.       ..  ...*@@@@@@#+@@C @</text>
-    <text x="63.0" y="184.1">    @@@@@   #@@@@@@*   :@@@@@@@#     # .</text>
-    <text x="63.0" y="196.8">    @@@@   @d+C#@@d. CCC@@@@@m..      @</text>
-    <text x="63.0" y="209.4">      @@    .#@@@@@@.dd@@@@@@@@@@.    @</text>
-    <text x="63.0" y="222.1">       .   #@# @@@@. -  +@@@@d:.X:</text>
-    <text x="63.0" y="234.7">       @  .Xd##@@m : .    ##md         :</text>
-    <text x="63.0" y="247.4">       @      :-X  #   @C @C+:</text>
-    <text x="63.0" y="260.0">       @       :mXm@@d@@@@dd*.</text>
-    <text x="63.0" y="272.7">               X#@@@@@@@@@@@@X.</text>
-    <text x="63.0" y="285.3">        @      @@@@#ddd@@@@@@@:+-.</text>
-    <text x="63.0" y="298.0">        @CC:  .@@@dX+*+Cd#@@@@*#@@*</text>
-    <text x="63.0" y="310.6">        .@@@#C @#dd#@@@@@@@@@@@@@@X -</text>
-    <text x="63.0" y="323.3">         @@@@@@@@#@@@@@@@@@@@@@@@@d@@</text>
-    <text x="63.0" y="335.9">          @@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+  <g fill="#E8E3F5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.416666666666668" xml:space="preserve">
+    <text x="45.0" y="44.4">     d@@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="56.4">     .@@@@@@@@#~~C**-+@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="68.4">     @@@@@@@@* .::..:--@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="80.4">     @@@@@@d           ~@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="92.3">     @@@@@X.            -d@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="104.3">     @@@@#o:         ..:@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="116.3">     @@@#C-.          .  ~m@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="128.3">     #@#Z:              .#@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="140.2">     Z@Z                .+XX#@@@#@@@@@#@@@@@@@@@</text>
+    <text x="45.0" y="152.2">      @+     .+dd#@@@@@##m-:+#~ommCXZZZZd##@@XX@</text>
+    <text x="45.0" y="164.2">      @    .*XZXm@@@@@@@@@-o#@@@@@@@@@@@d*oXX*~#</text>
+    <text x="45.0" y="176.2">     -#    -C@@@@@@@@@@@@+.~m@@@@@@@@@@@@@@#o**~</text>
+    <text x="45.0" y="188.2">   @@-     .+od@Cm@@@@@@#   :@@@@@@@@@@@##@@d**.</text>
+    <text x="45.0" y="200.1">   @+          .od#@@@m~    ~d@@@@@@@@@@@@@@#C+.</text>
+    <text x="45.0" y="212.1">   @:.                      -XCmm@@@@@@@@#ddmX+-</text>
+    <text x="45.0" y="224.1">   d-.               :      -XddC-XCo~+~~~~~*+~:</text>
+    <text x="45.0" y="236.1">   * :           .:~* ~C  .oX*:-d~::::::::--+*~~</text>
+    <text x="45.0" y="248.1">     +       ..:+XC*  *oCX@@@@@@#Z+~~-~~+~-*oo:#</text>
+    <text x="45.0" y="260.0">    .m.     .:-*Xo:   d@@@@@@@#dZZC*~~-:-~~XXX-@</text>
+    <text x="45.0" y="272.0">     #-.....:-++~~*mZodd@@#@@@@#mZdCXX**XCCZmd@m</text>
+    <text x="45.0" y="284.0">     dZ*++::--:~@@@@@o:+#@@@@@@@@@mmmmZm####d@@+</text>
+    <text x="45.0" y="296.0">     +do+o~--::d@Z~.:o-.:   .#@@@@@mdd#d@@@@#@d#</text>
+    <text x="45.0" y="308.0">      @d*++o+:*C: ..-C@@@@@@@@@@@@@d##@@@@@@@@</text>
+    <text x="45.0" y="319.9">       @ZooXo++~....  .+@@@@@@##d@@@#@@@@@@@@-</text>
+    <text x="45.0" y="331.9">        @#dddddC-..  ..:~+-+Cmddd@@@@@@@@@@@@</text>
+    <text x="45.0" y="343.9">         @@@@@@@#ddZd#@@@##@@##@@@@@@@@@@@@@</text>
+    <text x="45.0" y="355.9">          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="45.0" y="367.9">           m@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.@@</text>
   </g>
-  <text x="195.0" y="402.59999999999997" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#FF7D4D">Ayush Yadav</text>
-  <text x="195.0" y="426.59999999999997" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#FF7D4D">ayush@yadav:~$</text>
-  <text x="195.0" y="442.59999999999997" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#B9B2CC">AI/ML engineer</text>
-  <line x1="20" y1="468.59999999999997" x2="370" y2="468.59999999999997" stroke="#FF7D4D" stroke-opacity="0.45" stroke-width="2"/>
-  <text x="20" y="494.59999999999997" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Identity -</text>
-  <line x1="129" y1="490.59999999999997" x2="370" y2="490.59999999999997" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="20" y="517.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Role:</text>
-  <text x="81" y="517.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="24" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...</text>
-  <text x="113" y="517.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">AI Specialist, Xclusive Interiors</text>
-  <text x="20" y="540.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Focus:</text>
-  <text x="32" y="560.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">RAG pipelines, LLM agents, agent infra</text>
-  <text x="20" y="583.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Education:</text>
-  <text x="32" y="603.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">B.Tech ECE, MITS Gwalior, 2026</text>
-  <text x="20" y="626.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Location:</text>
-  <text x="112" y="626.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="149" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...................</text>
-  <text x="269" y="626.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">Indore, India</text>
-  <text x="20" y="649.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Status:</text>
-  <text x="96" y="649.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="118" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...............</text>
-  <text x="222" y="649.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">open to AI/ML roles</text>
-  <text x="20" y="672.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Engineering -</text>
-  <line x1="153" y1="668.5999999999999" x2="370" y2="668.5999999999999" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="20" y="695.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. quillrag:</text>
-  <text x="32" y="715.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">RAG server, one Rust binary, hybrid search</text>
-  <text x="20" y="738.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Query System:</text>
-  <text x="32" y="758.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">FastAPI RAG over PDFs, DOCX, email</text>
-  <text x="20" y="781.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. ECG Classification:</text>
-  <text x="32" y="801.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">94.34% on 21,892 held-out beats</text>
-  <text x="20" y="824.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Agent Recovery Runtime:</text>
-  <text x="32" y="844.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">safe retries for agent tool calls</text>
-  <text x="20" y="867.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Stack -</text>
-  <line x1="106" y1="863.5999999999999" x2="370" y2="863.5999999999999" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="20" y="890.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Languages:</text>
-  <text x="120" y="890.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="102" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">.............</text>
-  <text x="230" y="890.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">Python, Rust, .NET</text>
-  <text x="20" y="913.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. ML:</text>
-  <text x="32" y="933.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">PyTorch, LangChain, CrewAI, vector search</text>
-  <text x="20" y="956.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Infra:</text>
-  <text x="88" y="956.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="47" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">......</text>
-  <text x="144" y="956.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">FastAPI, Docker, GCP, Airflow</text>
-  <text x="20" y="979.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - GitHub -</text>
-  <line x1="114" y1="975.5999999999999" x2="370" y2="975.5999999999999" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="20" y="1002.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Repos:</text>
-  <text x="88" y="1002.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="203" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">..........................</text>
-  <text x="300" y="1002.5999999999999" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">34 public</text>
-  <text x="20" y="1025.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Followers:</text>
-  <text x="120" y="1025.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="32" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">....</text>
-  <text x="159" y="1025.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">14 followers · 15 following</text>
-  <text x="20" y="1048.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Off the clock -</text>
-  <line x1="168" y1="1044.6" x2="370" y2="1044.6" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="20" y="1071.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Games:</text>
-  <text x="88" y="1071.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="32" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">....</text>
-  <text x="128" y="1071.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">PlayCue, Dubki, both in one tap</text>
-  <text x="20" y="1094.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Contact -</text>
-  <line x1="122" y1="1090.6" x2="370" y2="1090.6" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="20" y="1117.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Website:</text>
-  <text x="104" y="1117.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="149" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...................</text>
-  <text x="261" y="1117.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">ayush-yadav.me</text>
-  <text x="20" y="1140.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. LinkedIn:</text>
-  <text x="112" y="1140.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="118" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...............</text>
-  <text x="237" y="1140.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">in/ayushyadav2611</text>
-  <text x="20" y="1163.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Email:</text>
-  <text x="88" y="1163.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="86" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...........</text>
-  <text x="183" y="1163.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">aayush123yadav@gmail.com</text>
-  <text x="20" y="1186.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Resume:</text>
-  <text x="96" y="1186.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="125" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">................</text>
-  <text x="230" y="1186.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">Google Drive (PDF)</text>
+  <text x="195.0" y="433.83333333333337" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#FF7D4D">Ayush Yadav</text>
+  <text x="195.0" y="457.83333333333337" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#FF7D4D">ayush@yadav:~$</text>
+  <text x="195.0" y="473.83333333333337" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#B9B2CC">AI/ML engineer</text>
+  <line x1="20" y1="499.83333333333337" x2="370" y2="499.83333333333337" stroke="#FF7D4D" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="20" y="525.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Identity -</text>
+  <line x1="129" y1="521.8333333333334" x2="370" y2="521.8333333333334" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="20" y="548.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Role:</text>
+  <text x="81" y="548.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="24" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...</text>
+  <text x="113" y="548.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">AI Specialist, Xclusive Interiors</text>
+  <text x="20" y="571.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Focus:</text>
+  <text x="32" y="591.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">RAG pipelines, LLM agents, agent infra</text>
+  <text x="20" y="614.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Education:</text>
+  <text x="32" y="634.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">B.Tech ECE, MITS Gwalior, 2026</text>
+  <text x="20" y="657.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Location:</text>
+  <text x="112" y="657.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="149" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...................</text>
+  <text x="269" y="657.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">Indore, India</text>
+  <text x="20" y="680.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Status:</text>
+  <text x="96" y="680.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="118" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...............</text>
+  <text x="222" y="680.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">open to AI/ML roles</text>
+  <text x="20" y="703.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Engineering -</text>
+  <line x1="153" y1="699.8333333333334" x2="370" y2="699.8333333333334" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="20" y="726.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. quillrag:</text>
+  <text x="32" y="746.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">RAG server, one Rust binary, hybrid search</text>
+  <text x="20" y="769.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Query System:</text>
+  <text x="32" y="789.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">FastAPI RAG over PDFs, DOCX, email</text>
+  <text x="20" y="812.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. ECG Classification:</text>
+  <text x="32" y="832.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">94.34% on 21,892 held-out beats</text>
+  <text x="20" y="855.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Agent Recovery Runtime:</text>
+  <text x="32" y="875.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">safe retries for agent tool calls</text>
+  <text x="20" y="898.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Stack -</text>
+  <line x1="106" y1="894.8333333333334" x2="370" y2="894.8333333333334" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="20" y="921.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Languages:</text>
+  <text x="120" y="921.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="102" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">.............</text>
+  <text x="230" y="921.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">Python, Rust, .NET</text>
+  <text x="20" y="944.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. ML:</text>
+  <text x="32" y="964.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">PyTorch, LangChain, CrewAI, vector search</text>
+  <text x="20" y="987.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Infra:</text>
+  <text x="88" y="987.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="47" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">......</text>
+  <text x="144" y="987.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">FastAPI, Docker, GCP, Airflow</text>
+  <text x="20" y="1010.8333333333334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - GitHub -</text>
+  <line x1="114" y1="1006.8333333333334" x2="370" y2="1006.8333333333334" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="20" y="1033.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Repos:</text>
+  <text x="88" y="1033.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="203" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">..........................</text>
+  <text x="300" y="1033.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">34 public</text>
+  <text x="20" y="1056.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Followers:</text>
+  <text x="120" y="1056.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="32" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">....</text>
+  <text x="159" y="1056.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">14 followers · 15 following</text>
+  <text x="20" y="1079.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Off the clock -</text>
+  <line x1="168" y1="1075.8333333333335" x2="370" y2="1075.8333333333335" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="20" y="1102.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Games:</text>
+  <text x="88" y="1102.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="32" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">....</text>
+  <text x="128" y="1102.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">PlayCue, Dubki, both in one tap</text>
+  <text x="20" y="1125.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Contact -</text>
+  <line x1="122" y1="1121.8333333333335" x2="370" y2="1121.8333333333335" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="20" y="1148.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Website:</text>
+  <text x="104" y="1148.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="149" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...................</text>
+  <text x="261" y="1148.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">ayush-yadav.me</text>
+  <text x="20" y="1171.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. LinkedIn:</text>
+  <text x="112" y="1171.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="118" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...............</text>
+  <text x="237" y="1171.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">in/ayushyadav2611</text>
+  <text x="20" y="1194.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Email:</text>
+  <text x="88" y="1194.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="86" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">...........</text>
+  <text x="183" y="1194.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">aayush123yadav@gmail.com</text>
+  <text x="20" y="1217.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Resume:</text>
+  <text x="96" y="1217.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="125" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">................</text>
+  <text x="230" y="1217.8333333333335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">Google Drive (PDF)</text>
 </svg>

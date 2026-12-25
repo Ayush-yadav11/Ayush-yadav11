@@ -1,30 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="924" viewBox="0 0 1280 924" role="img" aria-label="Ayush Yadav, AI/ML engineer. AI Specialist at Xclusive Interiors. RAG pipelines, LLM agents, and the infrastructure around them. Open to AI/ML roles.">
   <rect width="1280" height="924" fill="#FFFFFF"/>
   <style>text{white-space:pre}</style>
-  <g fill="#17112B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15.0" xml:space="preserve">
-    <text x="56.0" y="105.2">              .d@@@@@@@@C</text>
-    <text x="56.0" y="122.5">            @@@@@@@@@@@@@@</text>
-    <text x="56.0" y="139.8">          :@@@@@@@@@@@@@@@+: X</text>
-    <text x="56.0" y="157.0">        m@@@@@@@@@@@@@@@@@@@@@@@@</text>
-    <text x="56.0" y="174.2">      @@@@@@@@@@@@@@@@@@@@@@@@@@X@@</text>
-    <text x="56.0" y="191.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.</text>
-    <text x="56.0" y="208.8">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
-    <text x="56.0" y="226.0">    @@@@@@@@@d#@@@@@@@@@@@@@@@@@@@@</text>
-    <text x="56.0" y="243.2">    @@@@@@@m**+-+*X+::-d@@@@@@@@@@@@:  +</text>
-    <text x="56.0" y="260.5">    @@@@@.       ..  ...*@@@@@@#+@@C @</text>
-    <text x="56.0" y="277.8">    @@@@@   #@@@@@@*   :@@@@@@@#     # .</text>
-    <text x="56.0" y="295.0">    @@@@   @d+C#@@d. CCC@@@@@m..      @</text>
-    <text x="56.0" y="312.2">      @@    .#@@@@@@.dd@@@@@@@@@@.    @</text>
-    <text x="56.0" y="329.5">       .   #@# @@@@. -  +@@@@d:.X:</text>
-    <text x="56.0" y="346.8">       @  .Xd##@@m : .    ##md         :</text>
-    <text x="56.0" y="364.0">       @      :-X  #   @C @C+:</text>
-    <text x="56.0" y="381.2">       @       :mXm@@d@@@@dd*.</text>
-    <text x="56.0" y="398.5">               X#@@@@@@@@@@@@X.</text>
-    <text x="56.0" y="415.8">        @      @@@@#ddd@@@@@@@:+-.</text>
-    <text x="56.0" y="433.0">        @CC:  .@@@dX+*+Cd#@@@@*#@@*</text>
-    <text x="56.0" y="450.2">        .@@@#C @#dd#@@@@@@@@@@@@@@X -</text>
-    <text x="56.0" y="467.5">         @@@@@@@@#@@@@@@@@@@@@@@@@d@@</text>
-    <text x="56.0" y="484.8">          @@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+  <g fill="#17112B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.500000000000002" xml:space="preserve">
+    <text x="56.0" y="88.0">     d@@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="102.4">     .@@@@@@@@#~~C**-+@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="116.8">     @@@@@@@@* .::..:--@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="131.1">     @@@@@@d           ~@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="145.5">     @@@@@X.            -d@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="159.9">     @@@@#o:         ..:@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="174.2">     @@@#C-.          .  ~m@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="188.6">     #@#Z:              .#@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="203.0">     Z@Z                .+XX#@@@#@@@@@#@@@@@@@@@</text>
+    <text x="56.0" y="217.4">      @+     .+dd#@@@@@##m-:+#~ommCXZZZZd##@@XX@</text>
+    <text x="56.0" y="231.8">      @    .*XZXm@@@@@@@@@-o#@@@@@@@@@@@d*oXX*~#</text>
+    <text x="56.0" y="246.1">     -#    -C@@@@@@@@@@@@+.~m@@@@@@@@@@@@@@#o**~</text>
+    <text x="56.0" y="260.5">   @@-     .+od@Cm@@@@@@#   :@@@@@@@@@@@##@@d**.</text>
+    <text x="56.0" y="274.9">   @+          .od#@@@m~    ~d@@@@@@@@@@@@@@#C+.</text>
+    <text x="56.0" y="289.2">   @:.                      -XCmm@@@@@@@@#ddmX+-</text>
+    <text x="56.0" y="303.6">   d-.               :      -XddC-XCo~+~~~~~*+~:</text>
+    <text x="56.0" y="318.0">   * :           .:~* ~C  .oX*:-d~::::::::--+*~~</text>
+    <text x="56.0" y="332.4">     +       ..:+XC*  *oCX@@@@@@#Z+~~-~~+~-*oo:#</text>
+    <text x="56.0" y="346.8">    .m.     .:-*Xo:   d@@@@@@@#dZZC*~~-:-~~XXX-@</text>
+    <text x="56.0" y="361.1">     #-.....:-++~~*mZodd@@#@@@@#mZdCXX**XCCZmd@m</text>
+    <text x="56.0" y="375.5">     dZ*++::--:~@@@@@o:+#@@@@@@@@@mmmmZm####d@@+</text>
+    <text x="56.0" y="389.9">     +do+o~--::d@Z~.:o-.:   .#@@@@@mdd#d@@@@#@d#</text>
+    <text x="56.0" y="404.3">      @d*++o+:*C: ..-C@@@@@@@@@@@@@d##@@@@@@@@</text>
+    <text x="56.0" y="418.6">       @ZooXo++~....  .+@@@@@@##d@@@#@@@@@@@@-</text>
+    <text x="56.0" y="433.0">        @#dddddC-..  ..:~+-+Cmddd@@@@@@@@@@@@</text>
+    <text x="56.0" y="447.4">         @@@@@@@#ddZd#@@@##@@##@@@@@@@@@@@@@</text>
+    <text x="56.0" y="461.8">          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="56.0" y="476.1">           m@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.@@</text>
   </g>
   <text x="420" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#C2410C">ayush@yadav</text>
   <line x1="564" y1="78" x2="1224" y2="78" stroke="#C2410C" stroke-opacity="0.45" stroke-width="2"/>
