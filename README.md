@@ -4,11 +4,11 @@ Two games you can open in one tap, and a set of tools that run on your own machi
 
 ## Open in one tap
 
-<a href="https://playcue.in/"><img src="assets/playcue.png" width="380" alt="PlayCue"></a>
+<a href="https://playcue.in/"><img src="assets/playcue.png" width="600" alt="PlayCue"></a>
 
 **[PlayCue](https://playcue.in/)**: name the song from a quarter second. A wrong guess costs 500.
 
-<a href="https://ayush-yadav11.github.io/dubki/"><img src="assets/dubki.png" width="380" alt="Dubki"></a>
+<a href="https://ayush-yadav11.github.io/dubki/"><img src="assets/dubki.png" width="600" alt="Dubki"></a>
 
 **[Dubki](https://ayush-yadav11.github.io/dubki/)**: eight questions a day about India, and the rarer your answer the deeper you dive.
 
