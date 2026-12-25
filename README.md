@@ -12,14 +12,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://playcue.in/"><img src="assets/playcue.png" width="300" alt="PlayCue"></a>
+      <a href="https://playcue.in/"><img src="assets/playcue.png" width="100%" alt="PlayCue"></a>
       <br>
       <a href="https://playcue.in/"><strong>PlayCue</strong></a>
       <br>
       <sub>name the song from a quarter second. A wrong guess costs 500.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ayush-yadav11.github.io/dubki/"><img src="assets/dubki.png" width="300" alt="Dubki"></a>
+      <a href="https://ayush-yadav11.github.io/dubki/"><img src="assets/dubki.png" width="100%" alt="Dubki"></a>
       <br>
       <a href="https://ayush-yadav11.github.io/dubki/"><strong>Dubki</strong></a>
       <br>
