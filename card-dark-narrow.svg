@@ -52,8 +52,8 @@
   <text x="88" y="590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="203" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">..................................</text>
   <text x="300" y="590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">34 public</text>
   <text x="20" y="613" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Followers:</text>
-  <text x="120" y="613" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="125" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">....................</text>
-  <text x="253" y="613" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">14 following 15</text>
+  <text x="120" y="613" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" textLength="32" lengthAdjust="spacing" fill="#FF7D4D" fill-opacity="0.42">.....</text>
+  <text x="159" y="613" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#EDE8FA">14 followers · 15 following</text>
   <text x="20" y="636" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D" fill-opacity="0.95"> - Off the clock -</text>
   <line x1="168" y1="632" x2="370" y2="632" stroke="#FF7D4D" stroke-opacity="0.3" stroke-width="2"/>
   <text x="20" y="659" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#FF7D4D">. Games:</text>
