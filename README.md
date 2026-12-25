@@ -1,47 +1,30 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/hero-narrow.svg">
-    <img src="assets/hero.svg" width="100%" alt="Ayush Yadav. Two games you can open in one tap. No account, no install, no server in the middle.">
+    <img src="assets/hero.svg" width="100%" alt="Ayush Yadav. AI/ML engineer building RAG pipelines, LLM agents, and the infrastructure around them.">
   </picture>
 </p>
 
-## Open in one tap
+## Engineering work
 
-<table>
-  <tr>
-    <td valign="top">
-      <a href="https://playcue.in/"><img src="assets/playcue.png" width="640" alt="PlayCue"></a>
-      <br>
-      <a href="https://playcue.in/"><strong>PlayCue</strong></a>
-      <br>
-      <sub>name the song from a quarter second. A wrong guess costs 500.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://ayush-yadav11.github.io/dubki/"><img src="assets/dubki.png" width="640" alt="Dubki"></a>
-      <br>
-      <a href="https://ayush-yadav11.github.io/dubki/"><strong>Dubki</strong></a>
-      <br>
-      <sub>eight questions a day about India, and the rarer your answer the deeper you dive.</sub>
-    </td>
-  </tr>
-</table>
-
-## Runs on your machine
-
-- **[quillrag](https://github.com/Ayush-yadav11/quillrag)**: a RAG server in one Rust binary, the model compiled in, nothing downloading on the first query.
-- **[Tern](https://github.com/Ayush-yadav11/tern-browser)**: a Chromium browser you can change, with ad blocking and no AI features.
-- **[Agent Recovery Runtime](https://github.com/Ayush-yadav11/agent-recovery-runtime)**: safe retries for agent tool calls whose response never arrived.
-
-## Measured, not claimed
-
+- **[quillrag](https://github.com/Ayush-yadav11/quillrag)**: a RAG server in one Rust binary, MiniLM compiled in, hybrid dense and BM25 retrieval, no model download.
+- **[Query System](https://github.com/Ayush-yadav11/Query_System)**: a FastAPI service that answers questions over uploaded PDFs, DOCX and email, four stages from embedding to synthesis with source attribution.
 - **[ECG classification](https://github.com/Ayush-yadav11/ECG-Classification)**: a 1D CNN over MIT-BIH heartbeats, 94.34% on 21,892 held-out beats.
-- **[Fake review detector](https://github.com/Ayush-yadav11/FakeReviewDetection)**: TF-IDF and an SVC trained on 40,432 labelled reviews, scoring in your browser.
+- **[Agent Recovery Runtime](https://github.com/Ayush-yadav11/agent-recovery-runtime)**: a Python runtime that makes side-effecting agent tool calls safe to retry when the response is lost.
+
+## Stack
+
+Python · PyTorch · FastAPI · RAG and vector search · LangChain and CrewAI · Docker · GCP · Airflow
+
+## Off the clock
+
+[PlayCue](https://playcue.in/) and [Dubki](https://ayush-yadav11.github.io/dubki/), two browser games I ship for fun, both playable in a tap.
 
 ## Now
 
 AI Specialist at Xclusive Interiors since September 2026. B.Tech in Electronics and Telecommunication, MITS Gwalior, 2026.
+
+Based in India, open to AI/ML roles.
 
 ---
 
